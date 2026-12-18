@@ -3,6 +3,7 @@ apt-get install unzip
 apt-get install apache2
 ## apt-get install apache2-threaded-dev
 apt-get install mysql-server
+apt-get install gh
 
 # apt-get install ncftp
 
@@ -18,3 +19,4 @@ apt-get install libdigest-hmac-perl
 apt-get install perlmagick
 apt-get install libnet-amazon-s3-perl
 apt-get install libssl-dev 
+
