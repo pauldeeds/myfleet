@@ -13,9 +13,9 @@ install Apache::Session
 install Geo::Gpx
 install XML::RSS
 install XML::RSS::Parser
-#install DBI
-#install DBD::mysql
-#install Cache::Memcached
+install DBI
+install DBD::mysql
+install Cache::Memcached
 install Net::DNS
 install LWP::Parallel
 
